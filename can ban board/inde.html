@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📋 Kanban Board</h1>
+  </header>
+
+  <main>
+    <div class="board">
+      <div class="column">
+        <div class="column-header">
+          <h3>To Do</h3>
+          <span class="task-count">0</span>
+        </div>
+        <ul class="task-list" data-column="todo"></ul>
+        <button class="btn btn-primary create-task">+ Add Task</button>
+      </div>
+
+      <div class="column">
+        <div class="column-header">
+          <h3>In Progress</h3>
+          <span class="task-count">0</span>
+        </div>
+        <ul class="task-list" data-column="progress"></ul>
+        <button class="btn btn-primary create-task">+ Add Task</button>
+      </div>
+
+      <div class="column">
+        <div class="column-header">
+          <h3>Done</h3>
+          <span class="task-count">0</span>
+        </div>
+        <ul class="task-list" data-column="done"></ul>
+        <button class="btn btn-primary create-task">+ Add Task</button>
+      </div>
+    </div>
+
+    <div class="modal">
+      <div class="modal-content">
+        <h2>Create Task</h2>
+        <form id="task-form">
+          <div class="form-group">
+            <input type="text" id="title" class="form-input" placeholder="Task title" required>
+          </div>
+          <div class="form-group">
+            <textarea id="desc" class="form-textarea" placeholder="Task description"></textarea>
+          </div>
+          <div class="form-group">
+            <input type="date" id="date" class="form-input">
+          </div>
+          <div class="modal-actions">
+            <button type="button" id="cancel" class="btn">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
